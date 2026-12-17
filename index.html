@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy Birthday Saad 💖 3D Edition</title>
+  <style>
+    :root {
+      --bg-1: #fff1e6;
+      --bg-2: #fde2ec;
+      --bg-3: #efe5ff;
+      --bg-4: #fff8f3;
+      --ink: #3c1939;
+      --muted: #6f436b;
+      --rose: #f25292;
+      --rose-deep: #c92d6c;
+      --peach: #ffb38a;
+      --lav: #a77bff;
+      --card: rgba(255, 255, 255, 0.78);
+      --card-strong: rgba(255, 255, 255, 0.92);
+      --border: rgba(255, 255, 255, 0.96);
+      --wa: #25d366;
+      --wa-dark: #189c49;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+      background:
+        radial-gradient(circle at 12% 14%, rgba(255, 196, 168, 0.65) 0%, transparent 42%),
+        radial-gradient(circle at 86% 18%, rgba(255, 166, 206, 0.62) 0%, transparent 45%),
+        radial-gradient(circle at 22% 82%, rgba(196, 164, 255, 0.58) 0%, transparent 48%),
+        radial-gradient(circle at 84% 80%, rgba(255, 224, 178, 0.65) 0%, transparent 44%),
+        linear-gradient(155deg, var(--bg-1) 0%, var(--bg-2) 42%, var(--bg-3) 78%, var(--bg-4) 100%);
+      background-size: 140% 140%;
+      animation: meshDrift 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes meshDrift {
+      0% { background-position: 0% 0%; }
+      50% { background-position: 60% 40%; }
+      100% { background-position: 100% 100%; }
+    }
+
+    .bokeh-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(28px);
+      opacity: 0.46;
+      animation: orbFloat 15s ease-in-out infinite;
+    }
+
+    .orb-1 { width: 220px; height: 220px; top: 8%; left: 6%; background: #ffc8b8; animation-delay: 0s; }
+    .orb-2 { width: 260px; height: 260px; top: 24%; right: 5%; background: #f8b4d9; animation-delay: -3s; }
+    .orb-3 { width: 240px; height: 240px; bottom: 16%; left: 10%; background: #d6b8ff; animation-delay: -6s; }
+    .orb-4 { width: 190px; height: 190px; bottom: 22%; right: 12%; background: #ffe2b0; animation-delay: -9s; }
+
+    @keyframes orbFloat {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(16px, -22px) scale(1.07); }
+    }
+
+    #sparkle-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px clamp(14px, 4vw, 34px) 108px;
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .pill {
+      background: var(--card-strong);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.5px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--rose-deep);
+      box-shadow: 0 8px 22px rgba(190, 95, 150, 0.14);
+    }
+
+    .hero {
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 2px solid var(--border);
+      border-radius: 32px;
+      padding: clamp(20px, 4.2vw, 38px);
+      box-shadow: 0 24px 56px rgba(165, 78, 138, 0.16);
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 26px;
+      align-items: center;
+      margin-bottom: 38px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #ffe3ef, #f2e4ff);
+      color: var(--rose-deep);
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 6px 15px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.9);
+    }
+
+    h1 {
+      font-size: clamp(2.05rem, 5.2vw, 3.15rem);
+      line-height: 1.12;
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, #f25292, #ff8d6b, #9b6bff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      font-size: clamp(0.98rem, 2.2vw, 1.08rem);
+      line-height: 1.74;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .vibe-box {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+    }
+
+    .vibe-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .vibe-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .vibe-btn {
+      border: 1.5px solid #eccbe0;
+      background: #fff;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .vibe-btn.active {
+      background: linear-gradient(135deg, #f25292, #a77bff);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 6px 16px rgba(175, 80, 150, 0.25);
+    }
+
+    .vibe-quote {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+    }
+
+    .btn {
+      border: none;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 12px 19px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff7eb3, #f25292);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(242, 82, 146, 0.34);
+    }
+
+    .btn-wish {
+      background: linear-gradient(135deg, #a77bff, #ff7eb3);
+      color: #fff;
+      box-shadow: 0 10px 22px rgba(155, 107, 255, 0.28);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      border: 1.5px solid #f4c8de;
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, var(--wa), var(--wa-dark));
+      color: #fff;
+      box-shadow: 0 10px 22px rgba(37, 211, 102, 0.3);
+    }
+
+    .stage-box {
+      position: relative;
+      width: 100%;
+      height: clamp(310px, 46vw, 410px);
+      border-radius: 26px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 28%, rgba(255, 255, 255, 0.95) 0%, rgba(255, 226, 239, 0.78) 55%, rgba(226, 206, 255, 0.78) 100%);
+      border: 2px solid rgba(255, 255, 255, 0.96);
+      box-shadow: inset 0 0 34px rgba(255, 140, 195, 0.25);
+      touch-action: none;
+    }
+
+    #three-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .wish-banner {
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--rose-deep);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(180, 80, 140, 0.16);
+      pointer-events: none;
+    }
+
+    .stage-hint {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.88);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--muted);
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .sec-head {
+      text-align: center;
+      margin: 42px 0 22px;
+    }
+
+    .sec-head h2 {
+      font-size: clamp(1.55rem, 3.6vw, 2.2rem);
+      font-weight: 900;
+      margin-bottom: 6px;
+    }
+
+    .sec-head p {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.98rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .polaroid {
+      background: var(--card-strong);
+      backdrop-filter: blur(12px);
+      padding: 13px 13px 18px;
+      border-radius: 20px;
+      box-shadow: 0 16px 34px rgba(155, 75, 130, 0.14);
+      border: 2px solid var(--border);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .polaroid:hover {
+      transform: translateY(-6px) rotate(-0.6deg);
+      box-shadow: 0 22px 40px rgba(155, 75, 130, 0.2);
+    }
+
+    .photo-frame {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff0f7;
+      position: relative;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .polaroid-caption {
+      margin-top: 12px;
+      font-weight: 900;
+      font-size: 0.98rem;
+      text-align: center;
+      color: var(--ink);
+    }
+
+    .polaroid-sub {
+      margin-top: 4px;
+      font-size: 0.82rem;
+      text-align: center;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .flip-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .flip-card {
+      perspective: 1100px;
+      height: 220px;
+      cursor: pointer;
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      border-radius: 24px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border: 2px solid var(--border);
+      box-shadow: 0 14px 28px rgba(170, 85, 140, 0.13);
+    }
+
+    .flip-front {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.94), rgba(255, 232, 244, 0.88));
+    }
+
+    .flip-back {
+      background: linear-gradient(135deg, #f25292, #9b6bff);
+      color: #fff;
+      transform: rotateY(180deg);
+    }
+
+    .flip-emoji {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .flip-title {
+      font-weight: 900;
+      font-size: 1.06rem;
+      line-height: 1.3;
+    }
+
+    .flip-note {
+      font-size: 0.86rem;
+      opacity: 0.94;
+      margin-top: 8px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .vault-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .vault-card {
+      background: var(--card-strong);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 20px 22px;
+      box-shadow: 0 14px 28px rgba(165, 80, 140, 0.12);
+      cursor: pointer;
+      transition: transform 0.18s ease;
+    }
+
+    .vault-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .vault-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .vault-title {
+      font-weight: 900;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
+
+    .vault-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #ffe3ef;
+      color: var(--rose-deep);
+      white-space: nowrap;
+    }
+
+    .vault-body {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed #ecc8dc;
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: var(--muted);
+      font-weight: 600;
+      display: none;
+    }
+
+    .vault-card.open .vault-body {
+      display: block;
+    }
+
+    .letter-box {
+      margin-top: 42px;
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 2px solid var(--border);
+      border-radius: 30px;
+      padding: clamp(24px, 5vw, 44px);
+      box-shadow: 0 20px 46px rgba(175, 85, 145, 0.15);
+    }
+
+    .letter-seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffe1ee;
+      color: var(--rose-deep);
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .letter-box h3 {
+      font-size: clamp(1.4rem, 3.2vw, 1.88rem);
+      font-weight: 900;
+      margin-bottom: 16px;
+      color: var(--rose-deep);
+    }
+
+    .letter-box p {
+      font-size: clamp(1rem, 2.2vw, 1.08rem);
+      line-height: 1.86;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: var(--ink);
+    }
+
+    .sign {
+      font-weight: 900;
+      font-size: 1.1rem;
+      color: #b52b66;
+      margin-top: 12px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: rgba(60, 25, 57, 0.95);
+      color: #fff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 60;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .share-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 2px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 999px;
+      box-shadow: 0 14px 34px rgba(70, 20, 60, 0.2);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      max-width: calc(100vw - 24px);
+    }
+
+    .share-bar span {
+      font-size: 0.86rem;
+      font-weight: 800;
+      padding-left: 8px;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .photo-grid,
+      .flip-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .vault-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .photo-grid,
+      .flip-grid {
+        grid-template-columns: 1fr;
+      }
+      .share-bar span {
+        display: none;
+      }
+      .share-bar {
+        width: calc(100vw - 24px);
+        justify-content: space-between;
+        padding: 8px 10px;
+      }
+      .share-bar .btn {
+        padding: 10px 14px;
+        font-size: 0.84rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bokeh-layer" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+  <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
+
+  <div class="container">
+    <div class="top-bar">
+      <div class="pill">🎂 Happy Birthday Saad</div>
+      <div class="pill">✨ 3D Pookie Aesthetic Edition</div>
+      <div class="pill">📱 PC & Mobile Ready</div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <div class="badge">🎀 Dil Se Special Birthday Surprise 🎀</div>
+        <h1>Happy Birthday, <span>Saad!</span></h1>
+        <p class="hero-sub">
+          Saad, aaj ka din tumhare naam hai! Ek soft, aesthetic aur 3D pookie duniya banayi hai jismein 3D cake, wish candle, floating hearts, yaadon wali photos, mature reflections aur dil se likhi baatein hain.
+        </p>
+
+        <div class="vibe-box">
+          <div class="vibe-label">Aaj Ki Vibe Chuno:</div>
+          <div class="vibe-pills">
+            <button type="button" class="vibe-btn active" data-speed="1.35" data-note="🌿 Calm & Grateful: Jo mil gaya hai uska shukriya, aur jo aane wala hai uske liye taiyari.">Calm & Grateful</button>
+            <button type="button" class="vibe-btn" data-speed="2.3" data-note="🎯 Focused & Ambitious: Shor kam, kaam zyada—steady steps se bade goals ki taraf.">Focused & Ambitious</button>
+            <button type="button" class="vibe-btn" data-speed="3.2" data-note="🎉 Celebration Mode: Aaj thoda ruk kar khud ki mehnat aur khushi ko celebrate karo!">Celebration Mode</button>
+          </div>
+          <div class="vibe-quote" id="vibeQuote">🌿 Calm & Grateful: Jo mil gaya hai uska shukriya, aur jo aane wala hai uske liye taiyari.</div>
+        </div>
+
+        <div class="hero-btns">
+          <button type="button" class="btn btn-primary" id="burstBtn">🎉 3D Hearts Burst</button>
+          <button type="button" class="btn btn-wish" id="wishBtn">🕯️ Make a Wish</button>
+          <a href="#photos" class="btn btn-secondary">📸 Photos Dekho</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa" id="waTopBtn">💬 WhatsApp Share</a>
+        </div>
+      </div>
+
+      <div class="stage-box">
+        <div class="wish-banner" id="wishBanner">✨ Candle jal rahi hai—wish maango!</div>
+        <canvas id="three-canvas"></canvas>
+        <div class="stage-hint">👆 / 🖱️ Drag karke 3D Cake ghumao • Pinch/Scroll zoom</div>
+      </div>
+    </section>
+
+    <section id="photos">
+      <div class="sec-head">
+        <h2>📸 Saad Ki Special Yaadein</h2>
+        <p>Sirf tumhari chuni hui photos—link kholne wala koi aur inhe badal nahi sakta</p>
+      </div>
+
+      <div class="photo-grid" id="photoGrid"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>💌 Mature & Real Reflections (Tap To Flip!)</h2>
+        <p>Har card ko click ya tap karke peeche ka thoughtful message padho</p>
+      </div>
+
+      <div class="flip-grid">
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <div class="flip-emoji">🌱</div>
+              <div class="flip-title">Card #1: Quiet Growth</div>
+              <div class="flip-note">Tap karke peeche ka message padho ✨</div>
+            </div>
+            <div class="flip-face flip-back">
+              <div class="flip-title">Har Din Thoda Behtar</div>
+              <div class="flip-note">Saad, asli tarakki aksar shor ke bina hoti hai—tumhari steady growth aur samajh waqai kaabil-e-tareef hai 💖</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <div class="flip-emoji">🤍</div>
+              <div class="flip-title">Card #2: Grounded & Genuine</div>
+              <div class="flip-note">Tap karke peeche ka message padho ✨</div>
+            </div>
+            <div class="flip-face flip-back">
+              <div class="flip-title">Apni Asli Pehchaan</div>
+              <div class="flip-note">Duniya mein bohot kuch badalta hai, par tumhari honesty, warmth aur pookie side usse aur khaas banati hai 🎀</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <div class="flip-emoji">🧭</div>
+              <div class="flip-title">Card #3: Direction & Clarity</div>
+              <div class="flip-note">Tap karke peeche ka message padho ✨</div>
+            </div>
+            <div class="flip-face flip-back">
+              <div class="flip-title">Sahi Faisle Aur Himmat</div>
+              <div class="flip-note">Jab bhi raaste thode uljhe lagein, tumhari clarity aur patience tumhe sahi mod tak le aayegi 🌟</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <div class="flip-emoji">🍃</div>
+              <div class="flip-title">Card #4: Mental Peace</div>
+              <div class="flip-note">Tap karke peeche ka message padho ✨</div>
+            </div>
+            <div class="flip-face flip-back">
+              <div class="flip-title">Sukoon Sabse Zaroori Hai</div>
+              <div class="flip-note">Har zimmedari aur target ke beech khud ke sukoon aur health ko kabhi nazarandaaz mat karna 🤍</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <div class="flip-emoji">⏳</div>
+              <div class="flip-title">Card #5: Patience With Process</div>
+              <div class="flip-note">Tap karke peeche ka message padho ✨</div>
+            </div>
+            <div class="flip-face flip-back">
+              <div class="flip-title">Waqt Apna Rang Lata Hai</div>
+              <div class="flip-note">Jo beej tumne mehnat aur sabr se boye hain, woh sahi waqt par zaroor phal denge ✨</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <div class="flip-emoji">🤝</div>
+              <div class="flip-title">Card #6: Real Support</div>
+              <div class="flip-note">Tap karke peeche ka message padho ✨</div>
+            </div>
+            <div class="flip-face flip-back">
+              <div class="flip-title">Akele Nahi Ho Tum</div>
+              <div class="flip-note">Chahe din achha ho ya thoda heavy—dil se duaayein aur saath hamesha tumhare saath hai 💕</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>🗝️ "Open When..." Mature Notes For Saad</h2>
+        <p>Jab kabhi kisi khaas moment mein tumhe ek chhoti si reminder note chahiye ho, toh card par tap karo</p>
+      </div>
+
+      <div class="vault-grid">
+        <div class="vault-card" onclick="this.classList.toggle('open')">
+          <div class="vault-top">
+            <div class="vault-title">Open When: Kaam Ya Padhai Ka Load Zyada Ho</div>
+            <div class="vault-tag">Tap to Open</div>
+          </div>
+          <div class="vault-body">
+            Saad, sab kuch ek hi din mein solve karne ki zaroorat nahi hoti. Ek deep breath lo, ek priority chuno, aur baaki cheezon ko thoda waqt do. Tum pehle bhi bohot kuch sambhaal chuke ho—yeh bhi ho jayega.
+          </div>
+        </div>
+
+        <div class="vault-card" onclick="this.classList.toggle('open')">
+          <div class="vault-top">
+            <div class="vault-title">Open When: Khud Par Thoda Doubt Aaye</div>
+            <div class="vault-tag">Tap to Open</div>
+          </div>
+          <div class="vault-body">
+            Har kisi ki timeline alag hoti hai. Apne pichle ek saal ko dekho—tumne kitna seekha, kitna handle kiya aur kitna aage badhe. Tum apni soch se zyada capable ho.
+          </div>
+        </div>
+
+        <div class="vault-card" onclick="this.classList.toggle('open')">
+          <div class="vault-top">
+            <div class="vault-title">Open When: Koi Naya Step Lena Ho</div>
+            <div class="vault-tag">Tap to Open</div>
+          </div>
+          <div class="vault-body">
+            100% perfect condition ka intezar karoge toh shuruat mein der ho sakti hai. Sahi intent ke saath pehla kadam rakho—baaki seekhne aur sudharne ka kaam saath-saath chalta rahega.
+          </div>
+        </div>
+
+        <div class="vault-card" onclick="this.classList.toggle('open')">
+          <div class="vault-top">
+            <div class="vault-title">Open When: Bas Ek Warm Reminder Chahiye Ho</div>
+            <div class="vault-tag">Tap to Open</div>
+          </div>
+          <div class="vault-body">
+            Tumhari presence, tumhari samajh aur tumhara pyaara nature waqai special hai. Aaj apne birthday par khud ke saath thoda soft aur kind raho.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-box">
+      <div class="letter-seal">💌 Dil Se Likha Birthday Letter</div>
+      <h3>Mere Pyaare Saad, Aaj Tumhare Liye Kuch Baatein...</h3>
+      <p>
+        Saad, janamdin par aksar log bade-bade waade karte hain, par aaj main tumhare liye sirf ek sachhi aur dil se nikli baat kehna chahta hoon—tum jaise ho, wahi bohot khoobsurat hai. Tumhari pookie si cute energy ke saath-saath jo maturity aur samajh tum mein aayi hai, woh is birthday ko aur bhi khaas banati hai.
+      </p>
+      <p>
+        Zindagi aage badhne ke saath thodi real aur thodi demanding zaroor hoti hai, lekin saath hi woh humein apni asli taqat aur priorities bhi sikhati hai. Meri dua hai ki is naye saal mein tumhe aise mauke milein jahan tumhari mehnat, tumhara honesty aur tumhara talent dono ko sahi pehchaan mile.
+      </p>
+      <p>
+        Kabhi khud ko kam mat samajhna, aur kabhi apni khushi ke liye guilt mat rakho. Achhe waqt ko dil khol kar jiyo, aur mushkil waqt mein yaad rakho ki tum akela nahi ho.
+      </p>
+      <div class="sign">Happy Birthday once again, Saad! Dher saare pyaar, respect aur duaon ke saath 💖🎂</div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast">Link copy ho gaya!</div>
+
+  <div class="share-bar">
+    <span>Saad ko wish bhejna hai?</span>
+    <button type="button" class="btn btn-secondary" id="copyBtn">🔗 Copy Link</button>
+    <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa" id="waBottomBtn">
+      💬 WhatsApp Share
+    </a>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <script>
+    // Yahan apni photos ke URLs ya GitHub repo wali image files ka naam daalo (jaise "./photo1.jpg").
+    // Agar img khali ("") rakhoge toh automatic default aesthetic card dikhega.
+    const cuteCards = [
+      { img: "", title: "Birthday Star Saad", sub: "Aaj ka sabse special din!", bg1: "#ffb5a7", bg2: "#fff1eb", emoji: "👑", tag: "BIRTHDAY STAR" },
+      { img: "", title: "Pookie Mood On", sub: "Soft vibes & genuine smiles", bg1: "#d8b4fe", bg2: "#faf5ff", emoji: "🧸", tag: "POOKIE VIBE" },
+      { img: "", title: "Sweet Cake & Wishes", sub: "Har wish dil se poori ho", bg1: "#ff9ebb", bg2: "#fff0f6", emoji: "🎂", tag: "SWEET DAY" },
+      { img: "", title: "Sukoon & Good Energy", sub: "Hamesha halka aur khush mann", bg1: "#a5f3fc", bg2: "#ecfeff", emoji: "🌸", tag: "GOOD VIBES" },
+      { img: "", title: "Bright Future Ahead", sub: "Har mehnat ka meetha phal", bg1: "#fde68a", bg2: "#fffbeb", emoji: "✨", tag: "BIG DREAMS" },
+      { img: "", title: "Dil Se Yaadein", sub: "Aise hi pyaare bane raho", bg1: "#fbcfe8", bg2: "#fdf2f8", emoji: "💖", tag: "FOREVER BOND" }
+    ];
+
+    function makeCuteSvg(item) {
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${item.bg2}"/>
+              <stop offset="100%" stop-color="${item.bg1}"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="450" rx="28" fill="url(#g)"/>
+          <circle cx="95" cy="85" r="46" fill="#ffffff" fill-opacity="0.5"/>
+          <circle cx="510" cy="365" r="62" fill="#ffffff" fill-opacity="0.38"/>
+          <rect x="175" y="42" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.88"/>
+          <text x="300" y="66" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#3c1939">${item.tag}</text>
+          <text x="300" y="222" text-anchor="middle" font-size="112">${item.emoji}</text>
+          <text x="300" y="308" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="900" fill="#3c1939">${item.title}</text>
+          <text x="300" y="345" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#6f436b">${item.sub}</text>
+        </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg.trim());
+    }
+
+    const photoGrid = document.getElementById("photoGrid");
+    cuteCards.forEach((item) => {
+      const card = document.createElement("div");
+      card.className = "polaroid";
+      const src = item.img && item.img.trim() !== "" ? item.img.trim() : makeCuteSvg(item);
+
+      card.innerHTML = `
+        <div class="photo-frame">
+          <img src="${src}" alt="${item.title}" />
+        </div>
+        <div class="polaroid-caption">${item.title}</div>
+        <div class="polaroid-sub">${item.sub}</div>
+      `;
+      photoGrid.appendChild(card);
+    });
+
+    const toastEl = document.getElementById("toast");
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2400);
+    }
+
+    function setupSharing() {
+      const url = window.location.href;
+      const msg = `Happy Birthday Saad! 💖🎂 Tumhare liye ek cute 3D pookie birthday website banayi hai—yahan open karke dekho: ${url}`;
+      const waHref = `https://wa.me/?text=${encodeURIComponent(msg)}`;
+      document.getElementById("waTopBtn").href = waHref;
+      document.getElementById("waBottomBtn").href = waHref;
+
+      document.getElementById("copyBtn").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(url);
+          showToast("Website link copy ho gaya! 🔗");
+        } catch {
+          showToast("Address bar se link copy kar lo!");
+        }
+      });
+    }
+    setupSharing();
+
+    const spCanvas = document.getElementById("sparkle-canvas");
+    const spCtx = spCanvas.getContext("2d");
+    let sparkles = [];
+
+    function resizeSparkles() {
+      spCanvas.width = window.innerWidth;
+      spCanvas.height = window.innerHeight;
+    }
+    resizeSparkles();
+    window.addEventListener("resize", resizeSparkles);
+
+    const spColors = ["#ff7eb3", "#ffc299", "#c89eff", "#ff9ec7", "#ffe082"];
+    for (let i = 0; i < 36; i++) {
+      sparkles.push({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        r: 2 + Math.random() * 3.5,
+        vy: 0.25 + Math.random() * 0.55,
+        vx: (Math.random() - 0.5) * 0.35,
+        phase: Math.random() * Math.PI * 2,
+        color: spColors[i % spColors.length]
+      });
+    }
+
+    function drawSparkles() {
+      spCtx.clearRect(0, 0, spCanvas.width, spCanvas.height);
+      const now = performance.now() * 0.002;
+      for (const s of sparkles) {
+        s.y -= s.vy;
+        s.x += s.vx + Math.sin(now + s.phase) * 0.25;
+        if (s.y < -10) {
+          s.y = spCanvas.height + 10;
+          s.x = Math.random() * spCanvas.width;
+        }
+        spCtx.save();
+        spCtx.globalAlpha = 0.45 + Math.sin(now * 1.5 + s.phase) * 0.25;
+        spCtx.fillStyle = s.color;
+        spCtx.beginPath();
+        spCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        spCtx.fill();
+        spCtx.restore();
+      }
+      requestAnimationFrame(drawSparkles);
+    }
+    drawSparkles();
+  </script>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    const canvas = document.getElementById('three-canvas');
+    const box = canvas.parentElement;
+    const scene = new THREE.Scene();
+
+    const camera = new THREE.PerspectiveCamera(45, box.clientWidth / box.clientHeight, 0.1, 100);
+    camera.position.set(0, 2.2, 6.2);
+
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setSize(box.clientWidth, box.clientHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.enablePan = false;
+    controls.autoRotate = true;
+    controls.autoRotateSpeed = 1.35;
+    controls.target.set(0, 0.2, 0);
+
+    scene.add(new THREE.AmbientLight(0xfff4f8, 1.55));
+    const dirLight = new THREE.DirectionalLight(0xffffff, 1.45);
+    dirLight.position.set(4, 6, 5);
+    scene.add(dirLight);
+
+    const cake = new THREE.Group();
+    const plate = new THREE.Mesh(
+      new THREE.CylinderGeometry(1.45, 1.25, 0.12, 36),
+      new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.3 })
+    );
+    plate.position.y = -0.75;
+    cake.add(plate);
+
+    const tier1 = new THREE.Mesh(
+      new THREE.CylinderGeometry(1.08, 1.1, 0.72, 36),
+      new THREE.MeshStandardMaterial({ color: 0xff8ec7, roughness: 0.45 })
+    );
+    tier1.position.y = -0.32;
+    cake.add(tier1);
+
+    const tier2 = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.76, 0.78, 0.58, 36),
+      new THREE.MeshStandardMaterial({ color: 0xd9b3ff, roughness: 0.45 })
+    );
+    tier2.position.y = 0.32;
+    cake.add(tier2);
+
+    const creamMat = new THREE.MeshStandardMaterial({ color: 0xfffaf7, roughness: 0.3 });
+    for (let i = 0; i < 10; i++) {
+      const a = (i / 10) * Math.PI * 2;
+      const dollop = new THREE.Mesh(new THREE.SphereGeometry(0.085, 14, 14), creamMat);
+      dollop.position.set(Math.cos(a) * 0.75, 0.61, Math.sin(a) * 0.75);
+      cake.add(dollop);
+    }
+
+    const candle = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.065, 0.065, 0.42, 18),
+      new THREE.MeshStandardMaterial({ color: 0xff4d94 })
+    );
+    candle.position.y = 0.82;
+    cake.add(candle);
+
+    const flame = new THREE.Mesh(
+      new THREE.SphereGeometry(0.095, 16, 16),
+      new THREE.MeshBasicMaterial({ color: 0xffd166 })
+    );
+    flame.scale.set(0.8, 1.4, 0.8);
+    flame.position.y = 1.12;
+    cake.add(flame);
+
+    scene.add(cake);
+
+    function createHeart() {
+      const s = new THREE.Shape();
+      s.moveTo(0, 0.3);
+      s.bezierCurveTo(0, 0.5, -0.32, 0.66, -0.5, 0.42);
+      s.bezierCurveTo(-0.72, 0.12, -0.4, -0.22, 0, -0.56);
+      s.bezierCurveTo(0.4, -0.22, 0.72, 0.12, 0.5, 0.42);
+      s.bezierCurveTo(0.32, 0.66, 0, 0.5, 0, 0.3);
+      const g = new THREE.ExtrudeGeometry(s, { depth: 0.18, bevelEnabled: true, bevelSize: 0.05, bevelThickness: 0.05, bevelSegments: 3 });
+      g.center();
+      g.scale(0.26, 0.26, 0.26);
+      return g;
+    }
+
+    const heartGeo = createHeart();
+    const palette = [0xff5c9d, 0xffa69e, 0xb88cff, 0xff9ec7];
+    const orbiters = [];
+
+    for (let i = 0; i < 18; i++) {
+      const m = new THREE.Mesh(
+        heartGeo,
+        new THREE.MeshStandardMaterial({ color: palette[i % palette.length], roughness: 0.35 })
+      );
+      const ang = (i / 18) * Math.PI * 2;
+      const rad = 2.0 + (i % 3) * 0.55;
+      const baseY = -0.7 + (i % 5) * 0.45;
+      m.position.set(Math.cos(ang) * rad, baseY, Math.sin(ang) * rad);
+      scene.add(m);
+      orbiters.push({ m, baseY, phase: i * 0.6, speed: 1.1 + (i % 4) * 0.25 });
+    }
+
+    const bursts = [];
+    function spawnHeartsBurst(count = 16) {
+      for (let i = 0; i < count; i++) {
+        const m = new THREE.Mesh(
+          heartGeo,
+          new THREE.MeshStandardMaterial({ color: palette[i % palette.length] })
+        );
+        m.position.set(0, 0.5, 0);
+        const a = Math.random() * Math.PI * 2;
+        bursts.push({
+          m,
+          vx: Math.cos(a) * (0.04 + Math.random() * 0.05),
+          vy: 0.05 + Math.random() * 0.07,
+          vz: Math.sin(a) * (0.04 + Math.random() * 0.05),
+          life: 1
+        });
+        scene.add(m);
+      }
+    }
+
+    document.getElementById('burstBtn').addEventListener('click', () => spawnHeartsBurst(18));
+
+    const vibeQuote = document.getElementById('vibeQuote');
+    document.querySelectorAll('.vibe-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.vibe-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        controls.autoRotateSpeed = parseFloat(btn.dataset.speed || '1.35');
+        vibeQuote.textContent = btn.dataset.note;
+        spawnHeartsBurst(10);
+      });
+    });
+
+    let wishMade = false;
+    const wishBtn = document.getElementById('wishBtn');
+    const wishBanner = document.getElementById('wishBanner');
+    wishBtn.addEventListener('click', () => {
+      wishMade = !wishMade;
+      flame.visible = !wishMade;
+      if (wishMade) {
+        wishBanner.textContent = "🎉 Wish accepted! Saad ki saari khushiyaan poori hon 💖";
+        wishBtn.textContent = "🕯️ Candle Phir Jalao";
+        spawnHeartsBurst(24);
+      } else {
+        wishBanner.textContent = "✨ Candle jal rahi hai—wish maango!";
+        wishBtn.textContent = "🕯️ Make a Wish";
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (!box.clientWidth || !box.clientHeight) return;
+      camera.aspect = box.clientWidth / box.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(box.clientWidth, box.clientHeight);
+    });
+
+    const clock = new THREE.Clock();
+    function loop() {
+      requestAnimationFrame(loop);
+      const t = clock.getElapsedTime();
+      cake.position.y = Math.sin(t * 2) * 0.06;
+      if (flame.visible) {
+        flame.scale.y = 1.35 + Math.cos(t * 16) * 0.14;
+      }
+
+      for (const o of orbiters) {
+        o.m.position.y = o.baseY + Math.sin(t * o.speed + o.phase) * 0.25;
+        o.m.rotation.y += 0.015;
+      }
+
+      for (let i = bursts.length - 1; i >= 0; i--) {
+        const b = bursts[i];
+        b.m.position.x += b.vx;
+        b.m.position.y += b.vy;
